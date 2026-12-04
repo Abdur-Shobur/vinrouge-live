@@ -1,0 +1,1061 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1658995208ad05f95f": {
+      "type": "hero-banner",
+      "blocks": {
+        "8d591e0b-d408-44f1-8bd2-9b71f529aa90": {
+          "type": "slide",
+          "settings": {
+            "banner_layout": "hero-banner--full",
+            "color_scheme": "scheme-2",
+            "header_menu_text_color": "#ffffff",
+            "heading": "<h2>A Glass of Wine. A Beautiful Home. Welcome to Vin Rouge.</h2>",
+            "subheading": "Find the pieces that make your space feel exactly like you.",
+            "subheading_link": "",
+            "text": "",
+            "button_link_1": "shopify://collections/all",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--filled",
+            "button_link_2": "https://hellovinrouge.com/collections/all",
+            "button_label_2": "Explore",
+            "button_style_2": "button--filled",
+            "content_position": "center",
+            "content_alignment": "center",
+            "image": "shopify://shop_images/Vin_Rouge_-_Fall_outdoor_wine_2.jpg",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "enable_media_overlay_desktop": true,
+            "content_position_mobile": "center",
+            "content_alignment_mobile": "center",
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_Fall_outdoor_wine_2.jpg",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": true,
+            "enable_media_overlay_mobile": true
+          }
+        },
+        "slide_aQizGj": {
+          "type": "slide",
+          "settings": {
+            "banner_layout": "hero-banner--full",
+            "color_scheme": "scheme-2",
+            "header_menu_text_color": "#ffffff",
+            "heading": "<h2>Evenings Worth Lingering In.</h2>",
+            "subheading": "The details that make a home feel like yours.",
+            "subheading_link": "",
+            "text": "",
+            "button_link_1": "shopify://collections/all",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--filled",
+            "button_link_2": "shopify://collections/all",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "content_position": "center",
+            "content_alignment": "center",
+            "image": "shopify://shop_images/Vin_Rouge_-_elegant_fireplace.jpg",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "enable_media_overlay_desktop": false,
+            "content_position_mobile": "center",
+            "content_alignment_mobile": "center",
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_elegant_fireplace.jpg",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": true,
+            "enable_media_overlay_mobile": true
+          }
+        },
+        "slide_6VWqy8": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "banner_layout": "hero-banner--full",
+            "color_scheme": "scheme-4",
+            "header_menu_text_color": "#ffffff",
+            "heading": "",
+            "subheading": "",
+            "subheading_link": "",
+            "text": "",
+            "button_link_1": "shopify://collections",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop Now",
+            "button_style_1": "button--filled",
+            "button_link_2": "shopify://collections/all",
+            "button_label_2": "Explore",
+            "button_style_2": "button--outlined",
+            "content_position": "center",
+            "content_alignment": "center",
+            "image": "shopify://shop_images/Vin_Rough.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "enable_media_overlay_desktop": false,
+            "content_position_mobile": "center",
+            "content_alignment_mobile": "center",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "enable_media_overlay_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "8d591e0b-d408-44f1-8bd2-9b71f529aa90",
+        "slide_aQizGj",
+        "slide_6VWqy8"
+      ],
+      "settings": {
+        "enable_transparent_header": true,
+        "slider_height_auto": false,
+        "slider_height": 100,
+        "slideshow_autoplay_interval": 4,
+        "show_slideshow_navigation": true,
+        "slideshow_navigation_position": "hero__swiper-buttons--sides",
+        "color_scheme_arrows": "scheme-8",
+        "show_slideshow_pagination": true,
+        "slideshow_pagination_style": "style-2",
+        "floating_bar": false
+      }
+    },
+    "seo_content_KbC4yK": {
+      "type": "seo-content",
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "section_layout": "normal",
+        "heading": "A Slower Season at Home",
+        "heading_size": "h5",
+        "text": "<p>Bring beauty and calm into the everyday — with thoughtful pieces made for lingering.</p>",
+        "content_alignment": "center",
+        "section_width": "max-w-fluid",
+        "color_scheme": "scheme-2",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "marquees_TFD63r": {
+      "type": "marquees",
+      "blocks": {
+        "item_gj8RYW": {
+          "type": "item",
+          "settings": {
+            "icon": "theme-box",
+            "title": "Free Shipping Over $50",
+            "link": ""
+          }
+        },
+        "item_Nze9Bw": {
+          "type": "item",
+          "settings": {
+            "icon": "theme-box",
+            "title": "Original Art by Vin Rouge",
+            "link": ""
+          }
+        },
+        "item_K93HdY": {
+          "type": "item",
+          "settings": {
+            "icon": "theme-box",
+            "title": "Instant Digital Downloads",
+            "link": ""
+          }
+        },
+        "item_JUfXV4": {
+          "type": "item",
+          "settings": {
+            "icon": "theme-box",
+            "title": "Curated for Beautiful Living",
+            "link": ""
+          }
+        },
+        "item_bEFyRA": {
+          "type": "item",
+          "settings": {
+            "icon": "theme-box",
+            "title": "New Arrivals This Season",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_gj8RYW",
+        "item_Nze9Bw",
+        "item_K93HdY",
+        "item_JUfXV4",
+        "item_bEFyRA"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "marquee_duration_rate": 10,
+        "marquee_font_size": 6,
+        "marquee_items_spacing": 6,
+        "color_scheme": "",
+        "spacing_top": "0",
+        "spacing_bottom": "0"
+      }
+    },
+    "full_width_banner_MQgMni": {
+      "type": "full-width-banner",
+      "blocks": {
+        "subheading_NCXWGx": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "A quieter way to gather",
+            "link": ""
+          }
+        },
+        "heading_C8xzPU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Make Room for the Season",
+            "heading_size": "h3"
+          }
+        },
+        "content_jYRiXe": {
+          "type": "content",
+          "settings": {
+            "content": "<p>Thoughtful pieces for slow mornings, warm light, and evenings that linger a little longer.</p>"
+          }
+        },
+        "buttons_W9D8Gy": {
+          "type": "buttons",
+          "settings": {
+            "button_link_1": "shopify://collections/featured-collection",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--filled",
+            "color_scheme_first_button": "",
+            "button_link_2": "",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "color_scheme_second_button": ""
+          }
+        }
+      },
+      "block_order": [
+        "subheading_NCXWGx",
+        "heading_C8xzPU",
+        "content_jYRiXe",
+        "buttons_W9D8Gy"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_transparent_header": true,
+        "media_position": "background",
+        "section_height": "auto",
+        "content_position": "end",
+        "content_alignment": "center",
+        "image": "shopify://shop_images/Vin_Rough_7.png",
+        "video_external": "",
+        "show_controls_on_video": false,
+        "aspect_ratio": "auto",
+        "section_height_mobile": "auto",
+        "content_position_mobile": "end",
+        "content_alignment_mobile": "center",
+        "video_external_mobile": "",
+        "show_controls_on_video_mobile": false,
+        "aspect_ratio_mobile": "auto",
+        "section_width": "max-w-full",
+        "color_scheme": "",
+        "color_scheme_for_content": "",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "hero_banner_WnUFBN": {
+      "type": "hero-banner",
+      "blocks": {
+        "slide_LJPawt": {
+          "type": "slide",
+          "settings": {
+            "banner_layout": "hero-banner--30-70",
+            "color_scheme": "scheme-4",
+            "header_menu_text_color": "#ffffff",
+            "heading": "<h5>Gather Beautifully. Live in the Moment.</h5>",
+            "subheading": "Make space for the season",
+            "subheading_link": "",
+            "text": "<p>Layer your home with pieces that invite connection, comfort, and a slower pace this fall.</p>",
+            "button_link_1": "shopify://collections/popular-products",
+            "button_link_1_type": "button",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--filled",
+            "button_link_2": "",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "content_position": "end",
+            "content_alignment": "center",
+            "image": "shopify://shop_images/Vin_Rough_7.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "enable_media_overlay_desktop": false,
+            "content_position_mobile": "center",
+            "content_alignment_mobile": "center",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "enable_media_overlay_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "slide_LJPawt"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "enable_transparent_header": false,
+        "slider_height_auto": false,
+        "slider_height": 65,
+        "slideshow_autoplay_interval": 4,
+        "show_slideshow_navigation": true,
+        "slideshow_navigation_position": "hero__swiper-buttons--start",
+        "color_scheme_arrows": "scheme-5",
+        "show_slideshow_pagination": false,
+        "slideshow_pagination_style": "style-1",
+        "floating_bar": true
+      }
+    },
+    "16e24524-2040-41a4-b5ca-3a425d62879b": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_slide_RnfaVr": {
+          "type": "collection-slide",
+          "disabled": true,
+          "settings": {
+            "collection": "popular-products",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        },
+        "collection_slide_7qKnzD": {
+          "type": "collection-slide",
+          "settings": {
+            "collection": "graceful-gatherings",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        },
+        "collection_slide_8UbcnL": {
+          "type": "collection-slide",
+          "settings": {
+            "collection": "serene-sanctuary",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        },
+        "collection_slide_Jk3aWw": {
+          "type": "collection-slide",
+          "disabled": true,
+          "settings": {
+            "collection": "new-arrivals",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        },
+        "collection_slide_cxQ6TY": {
+          "type": "collection-slide",
+          "settings": {
+            "collection": "digital-downloads",
+            "heading": "",
+            "heading_size": "h4",
+            "subheading": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_slide_RnfaVr",
+        "collection_slide_7qKnzD",
+        "collection_slide_8UbcnL",
+        "collection_slide_Jk3aWw",
+        "collection_slide_cxQ6TY"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "layout": "layout-2",
+        "heading": "The Fall Edit",
+        "heading_size": "h6",
+        "subheading": "Pieces for gathering, nesting, and living well",
+        "content_padding": "2",
+        "button_label": "Explore the Edit",
+        "button_link": "shopify://collections",
+        "button_style": "button--text",
+        "card_layout": "collection",
+        "card_style": "compact",
+        "image_aspect_ratio": "1/1",
+        "card_content_alignment": "center",
+        "card_title_style": "card-single-text",
+        "collection_product_count": "hide",
+        "slides_per_view": 5,
+        "slides_per_view_mobile": 1,
+        "show_carousel_arrows": true,
+        "slideshow_alignment_center": true,
+        "enable_slideshow_overflow": true,
+        "slideshow_border": "both",
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-1",
+        "color_scheme_for_cards": "scheme-2",
+        "spacing_top": "1",
+        "spacing_bottom": "1"
+      }
+    },
+    "seo_content_UzNFcP": {
+      "type": "seo-content",
+      "disabled": true,
+      "settings": {
+        "section_layout": "normal",
+        "heading": "Art for the Season Ahead",
+        "heading_size": "h3",
+        "text": "<p>Original works chosen to bring depth, feeling, and a quiet point of view to the rooms you return to.</p>",
+        "content_alignment": "center",
+        "section_width": "max-w-narrower",
+        "color_scheme": "",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "full_width_banner_t7YAqm": {
+      "type": "full-width-banner",
+      "blocks": {
+        "heading_FMfeKH": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Season of Gathering Is Here",
+            "heading_size": "h4"
+          }
+        },
+        "content_hjz7UM": {
+          "type": "content",
+          "settings": {
+            "content": "<p>Wine accessories, original art, and home essentials — curated for the way you live this fall.</p>"
+          }
+        },
+        "buttons_eBiR3e": {
+          "type": "buttons",
+          "settings": {
+            "button_link_1": "shopify://pages/contact",
+            "button_link_1_type": "card",
+            "button_label_1": "Shop the Edit",
+            "button_style_1": "button--outlined",
+            "color_scheme_first_button": "scheme-5",
+            "button_link_2": "shopify://collections/all",
+            "button_label_2": "",
+            "button_style_2": "button--outlined",
+            "color_scheme_second_button": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_FMfeKH",
+        "content_hjz7UM",
+        "buttons_eBiR3e"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "enable_transparent_header": true,
+        "media_position": "background",
+        "section_height": "auto",
+        "content_position": "start",
+        "content_alignment": "start",
+        "video_external": "",
+        "show_controls_on_video": false,
+        "aspect_ratio": "auto",
+        "section_height_mobile": "auto",
+        "content_position_mobile": "center",
+        "content_alignment_mobile": "center",
+        "video_external_mobile": "",
+        "show_controls_on_video_mobile": false,
+        "aspect_ratio_mobile": "auto",
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-1",
+        "color_scheme_for_content": "scheme-2",
+        "spacing_inner": "4",
+        "spacing_top": "4",
+        "spacing_bottom": "4"
+      }
+    },
+    "featured_products_4eL4yE": {
+      "type": "featured-products",
+      "blocks": {
+        "collection_waiCtD": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "",
+            "products": [
+              "luxe-faux-fur-throw-blanket",
+              "rustic-flip-top-wood-lantern-hidden-drawer",
+              "wine-aerator-decanting-spouts-wine-gift-idea",
+              "12-bottle-bamboo-wine-rack-home-decor",
+              "mooka-allo-hepa-air-purifier-home"
+            ],
+            "vendor": "",
+            "collection_of_products": "",
+            "show_unavailable_products": false,
+            "card_text_heading": "",
+            "card_text_button_label": "",
+            "card_text_button_style": "button--filled",
+            "card_text_button_link": "",
+            "content_position": "center",
+            "content_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "collection_waiCtD"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "/* 1. Use a modern sans-serif font */body {font-family: \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; line-height: 1.6; /* Increases readability */ color: #333; /* Softer than pure black */ background-color: #f9f9f9; margin: 0; padding: 0;}",
+        " /* 2. Create a centered container (prevents content from stretching too wide) */.container {max-width: 1400px; margin: 0 auto; padding: 0 20px;}",
+        " /* 3. Add whitespace between sections */section {padding: 50px 0;}",
+        " /* 4. Simplify headings */h1,h2,h3 {color: #111; margin-bottom: 1rem; font-weight: 700;}"
+      ],
+      "settings": {
+        "layout": "layout-2",
+        "heading": "Discover the Vin Rouge Edit",
+        "heading_size": "h5",
+        "subheading": "",
+        "button_label": "Shop All",
+        "button_link": "shopify://collections/all",
+        "button_style": "button--outlined",
+        "max_products": 7,
+        "enable_slideshow_overflow": true,
+        "show_navigation_arrows": true,
+        "slideshow_autoplay_interval": 1,
+        "tab_button_style": "button--text",
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-1",
+        "spacing_top": "1",
+        "spacing_bottom": "1"
+      }
+    },
+    "multitile_A67eJg": {
+      "type": "multitile",
+      "blocks": {
+        "tile_dYjcUJ": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "column_factor": 3,
+            "row_factor": 2,
+            "color_scheme": "scheme-8",
+            "gradient_background_color": "",
+            "tile_aspect_ratio": "9/16",
+            "content_position_vertical": "justify-center",
+            "content_alignment": "align-start text-start",
+            "content_alignment_for_mobile": "align-end--mobile text-end--mobile",
+            "media_position": "background",
+            "heading": "Painted by Hand. Made for Your Home.",
+            "heading_size": "h4",
+            "text": "<p>Every art print in the Vin Rouge collection begins with a brush, a canvas, and a quiet afternoon. I'm Lauryn — founder of Vin Rouge and the artist behind every original piece.</p>",
+            "button_label": "Our Story",
+            "button_link": "/pages/about-us",
+            "button_style": "button--filled",
+            "image": "shopify://shop_images/Vin_Rouge_-_Founder_Image.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_Founder_Image.png",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "6"
+          }
+        },
+        "tile_J4jAMH": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "column_factor": 3,
+            "row_factor": 2,
+            "color_scheme": "scheme-2",
+            "gradient_background_color": "",
+            "tile_aspect_ratio": "auto",
+            "content_position_vertical": "justify-start",
+            "content_alignment": "align-start text-start",
+            "content_alignment_for_mobile": "align-center--mobile text-center--mobile",
+            "media_position": "background",
+            "heading": "Original Art, Instantly Yours",
+            "heading_size": "h4",
+            "text": "<p>Each print is hand-painted in acrylic, then made available as a high-resolution instant download — so you can bring original art into your home without the wait.</p>",
+            "button_label": "Shop Art Prints",
+            "button_link": "/collections/digital-downloads",
+            "button_style": "button--filled",
+            "image": "shopify://shop_images/Vin_Rouge_-_autumn-walk-framed.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "image_mobile": "shopify://shop_images/Vin_Rouge_-_autumn-walk-framed.png",
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "6"
+          }
+        }
+      },
+      "block_order": [
+        "tile_dYjcUJ",
+        "tile_J4jAMH"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "block_order_mobile": false,
+        "heading": "",
+        "heading_size": "h3",
+        "heading_alignment": "start",
+        "spacing_tile": "compact",
+        "color_scheme": "",
+        "section_width": "max-w-full",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "highlighted_product_6R9Nc6": {
+      "type": "highlighted-product",
+      "blocks": {
+        "title_j4Yp9d": {
+          "type": "title",
+          "settings": {}
+        },
+        "badge_nw84n7": {
+          "type": "badge",
+          "settings": {}
+        },
+        "text_mxHdQQ": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.highlighted_product.vendor }}",
+            "text_style": "link",
+            "link_to_resource": "vendor"
+          }
+        },
+        "price_gKh4H6": {
+          "type": "price",
+          "settings": {
+            "show_price_tax_info": true,
+            "show_price_shipping_info": false,
+            "show_price_custom_info": ""
+          }
+        },
+        "divider_QbYJcJ": {
+          "type": "divider",
+          "settings": {}
+        },
+        "variant_picker_xQXtde": {
+          "type": "variant_picker",
+          "settings": {
+            "title": "Variant picker",
+            "variant_picker_type": "buttons",
+            "variant_picker_layout": "product-selector--default",
+            "variant_options_with_thumbnails": "Color",
+            "size_guide_page": "",
+            "sizes_option": "Size"
+          }
+        },
+        "buy_buttons_GYAyze": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity": true,
+            "quantity_type": "inline",
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "product_link_gT4g9z": {
+          "type": "product_link",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_j4Yp9d",
+        "badge_nw84n7",
+        "text_mxHdQQ",
+        "price_gKh4H6",
+        "divider_QbYJcJ",
+        "variant_picker_xQXtde",
+        "buy_buttons_GYAyze",
+        "product_link_gT4g9z"
+      ],
+      "custom_css": [
+        "/* 1. Use a modern sans-serif font */body {font-family: \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; line-height: 1.6; /* Increases readability */ color: #333; /* Softer than pure black */ background-color: #f9f9f9; margin: 0; padding: 0;}",
+        " /* 2. Create a centered container (prevents content from stretching too wide) */.container {max-width: 1400px; margin: 0 auto; padding: 0 20px;}",
+        " /* 3. Add whitespace between sections */section {padding: 50px 0;}",
+        " /* 4. Simplify headings */h1,h2,h3 {color: #111; margin-bottom: 1rem; font-weight: 700;}"
+      ],
+      "settings": {
+        "highlighted_product": "portable-mini-air-humidifier-aroma-diffuser-usb-night-light",
+        "heading": "<p><strong>THIS WEEK'S PICK</strong></p>",
+        "product_media_object_fit": "cover",
+        "adaptive_ratio_and_auto_height": "default",
+        "media_transparent_background": true,
+        "disable_media_zoom": true,
+        "show_media_index": true,
+        "media_gallery_info": "",
+        "color_scheme_arrows": "scheme-2",
+        "section_width": "max-w-page",
+        "color_scheme": "scheme-1",
+        "spacing_top": "4",
+        "spacing_bottom": "4"
+      }
+    },
+    "seo_content_tAiwim": {
+      "type": "seo-content",
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "section_layout": "boxed",
+        "heading": "The Art of Gathering",
+        "heading_size": "h4",
+        "text": "<p>Considered finds for evenings shared slowly and spaces shaped around the way you live this fall.</p>",
+        "content_alignment": "center",
+        "section_width": "max-w-fluid",
+        "color_scheme": "scheme-2",
+        "spacing_inner": "2",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "multitile_PQpnPr": {
+      "type": "multitile",
+      "blocks": {
+        "tile_MKYibU": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "column_factor": 2,
+            "row_factor": 2,
+            "color_scheme": "scheme-2",
+            "gradient_background_color": "",
+            "tile_aspect_ratio": "3/4",
+            "content_position_vertical": "justify-end",
+            "content_alignment": "align-center text-center",
+            "content_alignment_for_mobile": "align-center--mobile text-center--mobile",
+            "media_position": "background",
+            "heading": "New This Season",
+            "heading_size": "h4",
+            "text": "<p>Fresh arrivals chosen for fall — wine accessories, home essentials, and original art worth discovering.</p>",
+            "button_label": "Shop New Arrivals",
+            "button_link": "shopify://collections/new-arrivals",
+            "button_style": "button--filled",
+            "image": "shopify://shop_images/S88939c38be0942479278439fb9b61058J.webp",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "6"
+          }
+        },
+        "tile_UeCt4e": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "column_factor": 2,
+            "row_factor": 2,
+            "color_scheme": "scheme-2",
+            "gradient_background_color": "",
+            "tile_aspect_ratio": "3/4",
+            "content_position_vertical": "justify-end",
+            "content_alignment": "align-center text-center",
+            "content_alignment_for_mobile": "align-center--mobile text-center--mobile",
+            "media_position": "background",
+            "heading": "Ships to Your Door",
+            "heading_size": "h4",
+            "text": "<p>Free shipping on U.S. orders over $50. Every beautiful piece deserves an effortless arrival.</p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "button_style": "button--filled",
+            "image": "shopify://shop_images/12.png",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "6"
+          }
+        },
+        "tile_afLCfp": {
+          "type": "tile",
+          "settings": {
+            "show_on": "both",
+            "column_factor": 2,
+            "row_factor": 2,
+            "color_scheme": "scheme-2",
+            "gradient_background_color": "",
+            "tile_aspect_ratio": "3/4",
+            "content_position_vertical": "justify-end",
+            "content_alignment": "align-center text-center",
+            "content_alignment_for_mobile": "align-center--mobile text-center--mobile",
+            "media_position": "background",
+            "heading": "Community Favorites",
+            "heading_size": "h4",
+            "text": "<p>The pieces our community keeps coming back to — timeless, considered, and made for beautiful living.</p>",
+            "button_label": "Shop Popular",
+            "button_link": "https://hellovinrouge.com/collections/all",
+            "button_style": "button--filled",
+            "image": "shopify://shop_images/Se53a135351b04dee8727406045fcf16dC.webp",
+            "video_external": "",
+            "show_controls_on_video": false,
+            "video_external_mobile": "",
+            "show_controls_on_video_mobile": false,
+            "spacing_inner": "6"
+          }
+        }
+      },
+      "block_order": [
+        "tile_MKYibU",
+        "tile_UeCt4e",
+        "tile_afLCfp"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "block_order_mobile": true,
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "spacing_tile": "default",
+        "color_scheme": "scheme-1",
+        "section_width": "max-w-page",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "testimonials_CMyt3F": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_qXzkny": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Emma L., Seattle WA",
+            "quote": "<p>“I never knew affordable luxury until I wrapped myself in the Luxe Sherpa Blanket—so soft and beautifully made. My living room has never felt more inviting.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_NUmDwd": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Daniel P., New York NY",
+            "quote": "<p>“The Crystal Curve Decanter is a conversation piece every time I host. It aerates perfectly and looks stunning on my table.”</p>",
+            "rating_score": 4,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_KRiPJ3": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Mia S., Portland OR",
+            "quote": "<p>“Vin Rouge’s Boho Tufted Cushion Cover transformed our family room overnight. It adds just the right touch of texture and craftsmanship.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_jbrGqN": {
+          "type": "testimonial",
+          "settings": {
+            "author": " Priya K., San Francisco CA",
+            "quote": "<p>“I gifted the 360° Spinning Decanter to my husband for our anniversary—he’s obsessed. It blends artistry and function seamlessly.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_KTQxBa": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Rachel T., Chicago IL",
+            "quote": "<p>“The Bamboo Bathtub Tray is my favorite self-care upgrade. Now I can soak in style with a book and glass of wine at arm’s reach.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_4dpRft": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Juan M., Miami FL",
+            "quote": "<p>“Their synthetic olive branches look so real I had to do a double-take. Great for adding greenery without the upkeep.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_6BQjYm": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Olivia H., Austin TX",
+            "quote": "<p>“I stocked up on the Mulberry Silk Pillowcase and Sleep Mask—my hair and skin have never felt better, and they look gorgeous on my bed.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_eRcpAz": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Sophie R., Boston MA",
+            "quote": "<p>“Every piece I’ve ordered—vases, trays, candleholders—arrives beautifully packaged with free shipping. Customer service is top-notch!”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_yH8yCG": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Marcus W., Denver CO",
+            "quote": "<p>“The Nordic Ceramic Mug with lid and spoon is my new morning ritual. It feels like drinking coffee at a boutique café every day.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "testimonial_xMPVKD": {
+          "type": "testimonial",
+          "settings": {
+            "author": "Alexis J., Atlanta GA",
+            "quote": "<p>“Quick delivery, thoughtful packaging, and decor that truly elevates my home—Vin Rouge has become my go-to for gifts and my own space.”</p>",
+            "rating_score": 5,
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_qXzkny",
+        "testimonial_NUmDwd",
+        "testimonial_KRiPJ3",
+        "testimonial_jbrGqN",
+        "testimonial_KTQxBa",
+        "testimonial_4dpRft",
+        "testimonial_6BQjYm",
+        "testimonial_eRcpAz",
+        "testimonial_yH8yCG",
+        "testimonial_xMPVKD"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "heading": "What Our Community Is Saying",
+        "heading_size": "h3",
+        "subheading": "Real stories from people who love beautiful living.",
+        "rating_icon": "star",
+        "layout": "carousel-none-media",
+        "slider_autoplay": 1,
+        "image_position": "image-start",
+        "image_aspect_ratio": "1 / 1",
+        "media_show_on": "both",
+        "spacing_inner": "2",
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-2",
+        "spacing_top": "4",
+        "spacing_bottom": "4"
+      }
+    },
+    "social_media_highlights_fVaa73": {
+      "type": "social-media-highlights",
+      "blocks": {
+        "image_m9bXnL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Vin_Rouge_-_cozy_fireplace_with_wreath.jpg",
+            "image_url": "",
+            "card_aspect_ratio": "same_as_section"
+          }
+        },
+        "image_34bPnK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Vin_Rouge_-_wine_fall.jpg",
+            "image_url": "",
+            "card_aspect_ratio": "same_as_section"
+          }
+        },
+        "image_Y3B3TH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/14.png",
+            "image_url": "",
+            "card_aspect_ratio": "same_as_section"
+          }
+        },
+        "image_Lcx9JC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/13.png",
+            "image_url": "",
+            "card_aspect_ratio": "same_as_section"
+          }
+        },
+        "image_WfqXni": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/11.png",
+            "image_url": "",
+            "card_aspect_ratio": "same_as_section"
+          }
+        }
+      },
+      "block_order": [
+        "image_m9bXnL",
+        "image_34bPnK",
+        "image_Y3B3TH",
+        "image_Lcx9JC",
+        "image_WfqXni"
+      ],
+      "custom_css": [
+        "h2 {font-size: 15px;}"
+      ],
+      "settings": {
+        "layout": "default",
+        "remove_desktop_spacing": false,
+        "heading": "Come Find Us",
+        "heading_size": "h4",
+        "subheading": "Follow @hellovinrouge for a look at how our community lives beautifully.                         In Loving Memory of Timothy, The Art & Wine Bunny",
+        "button_label": "Follow Us",
+        "button_link": "https://www.instagram.com/hellovinrouge",
+        "button_style": "button--filled",
+        "button_icon": "brand-instagram",
+        "content_card_color_scheme": "scheme-1",
+        "media_aspect_ratio": "1/1",
+        "autoplay_speed": 5,
+        "section_width": "max-w-full",
+        "color_scheme": "scheme-2",
+        "spacing_top": "0",
+        "spacing_bottom": "0"
+      }
+    }
+  },
+  "order": [
+    "1658995208ad05f95f",
+    "seo_content_KbC4yK",
+    "marquees_TFD63r",
+    "full_width_banner_MQgMni",
+    "hero_banner_WnUFBN",
+    "16e24524-2040-41a4-b5ca-3a425d62879b",
+    "seo_content_UzNFcP",
+    "full_width_banner_t7YAqm",
+    "featured_products_4eL4yE",
+    "multitile_A67eJg",
+    "highlighted_product_6R9Nc6",
+    "seo_content_tAiwim",
+    "multitile_PQpnPr",
+    "testimonials_CMyt3F",
+    "social_media_highlights_fVaa73"
+  ]
+}
