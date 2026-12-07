@@ -171,6 +171,47 @@ main h2.inline-richtext,
   margin-inline: 0;
 }
 
+/* Hero CTAs: equal width when 2 buttons stack on mobile */
+@media screen and (max-width: 749px) {
+  .hero-banner .hero__button {
+    display: inline-grid;
+    grid-auto-flow: row;
+    grid-template-columns: max-content;
+    justify-content: center;
+    justify-items: stretch;
+    gap: 12px;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .hero-banner .hero__content.text-start .hero__button {
+    margin-inline: 0;
+    justify-content: start;
+  }
+
+  .hero-banner .hero__button .button {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    white-space: nowrap;
+  }
+}
+
+/* Hero CTAs: hover = brand bg (#800020) + white text */
+@media (hover: hover) {
+  .hero-banner .hero__button .button:not(.button--text):hover {
+    background-color: #800020;
+    color: #ffffff;
+    border-color: #800020;
+  }
+}
+
+.hero-banner .hero__button .button:not(.button--text):active {
+  background-color: #800020;
+  color: #ffffff;
+  border-color: #800020;
+}
+
 /* --- Long text blocks ---------------------------------------------------- */
 .section-page-banner__text,
 .section-multitile__text,
