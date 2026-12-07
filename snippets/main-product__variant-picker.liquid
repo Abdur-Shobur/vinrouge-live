@@ -17,7 +17,10 @@
   endif
 %}
 
-{%- unless product.has_only_default_variant -%}
+{%- comment -%} VR: also hide the picker for single-variant products whose one option isn't "Default Title" (e.g. "Title: HWround12") {%- endcomment -%}
+{%- assign vr_hide_picker = product.has_only_default_variant -%}
+{%- if product.variants.size == 1 and product.gift_card? == false -%}{%- assign vr_hide_picker = true -%}{%- endif -%}
+{%- unless vr_hide_picker -%}
   <product-variant-selects
     id="product-variant-selects-{{ section.id }}"
     data-section="{{ section.id }}"

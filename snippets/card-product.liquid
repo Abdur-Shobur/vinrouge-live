@@ -284,6 +284,10 @@
           small-up-hide
         {%- endif -%}
       {%- endcapture -%}
+      {%- comment -%} VR: skip the "Available in 1 title" line for single-variant products {%- endcomment -%}
+      {%- assign vr_single_variant = false -%}
+      {%- if product_ref.has_only_default_variant or product_ref.variants.size == 1 -%}{%- assign vr_single_variant = true -%}{%- endif -%}
+      {%- if vr_single_variant == false -%}
       {%- if variants_display_desktop == 'info' or variants_display_mobile == 'info' -%}
         <span class="product-card__variants--info {{ swatch_info_class }}">
         {%- liquid
@@ -310,6 +314,7 @@
         -%}
         </span>
       {%- endif -%}
+      {%- endif -%}{%- comment -%} VR: end single-variant guard {%- endcomment -%}
       <ul class="product-card__variants--list product-card__variants--list--{{ settings.product_card_product_options_position }}">
         {%- comment -%}digifist-note -- this part is a need max variant setting{%- endcomment -%}
         {%- for opts in (1..3) -%}

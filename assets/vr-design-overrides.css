@@ -1,0 +1,1115 @@
+/* ==========================================================================
+   VR DESIGN OVERRIDES — Vin Rouge
+   Loaded in layout/theme.liquid AFTER the theme's own CSS.
+   Scope: typography, spacing, product cards, section layout.
+   Colours and font families are NOT changed here — only size, line-height,
+   letter-spacing, weight, case and layout.
+
+   Note: the theme sets 1rem = 9.9px (62.5% x body scale), so values here are
+   in px to match the spec exactly.
+   Breakpoints: mobile < 750px · tablet 750–1023px · desktop >= 1024px
+   (750px matches the theme's own small/medium breakpoint).
+   ========================================================================== */
+
+:root {
+  /* type */
+  --vr-body-size: 15px;
+  --vr-body-lh: 1.65;
+  --vr-h1: clamp(30px, 3vw, 44px);
+  --vr-h2: clamp(28px, 2.6vw, 40px);
+  --vr-eyebrow: 12px;
+
+  /* layout */
+  --vr-container: 1400px;
+  --vr-gutter: 16px;
+  --vr-section-y: 56px;
+  --vr-head-gap: 28px;
+  --vr-ease: 300ms ease;
+}
+
+@media screen and (min-width: 750px) {
+  :root {
+    --vr-body-size: 16px;
+    --vr-gutter: 24px;
+    --vr-section-y: 72px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  :root {
+    --vr-gutter: 40px;
+    --vr-section-y: 96px;
+    --vr-head-gap: 40px;
+  }
+}
+
+
+/* ==========================================================================
+   STEP 1 — GLOBAL TYPE SCALE
+   ========================================================================== */
+
+/* --- Body ---------------------------------------------------------------- */
+body {
+  font-size: var(--vr-body-size);
+  line-height: var(--vr-body-lh);
+}
+
+.rte p,
+.rte li {
+  line-height: var(--vr-body-lh);
+}
+
+.rte p {
+  margin-block: 0 1em;
+}
+
+.rte p:last-child {
+  margin-block-end: 0;
+}
+
+/* --- Headings: sentence case as written (was capitalize) ----------------- */
+h1, .h1, h2, .h2, h3, .h3 {
+  text-transform: none;
+}
+
+/* Page titles */
+h1,
+.h1,
+main h1.section__heading,
+main h1.page-banner__title {
+  font-size: var(--vr-h1);
+  line-height: 1.1;
+}
+
+/* Section headings (h2 and the section head heading whatever its h-size class) */
+main h2.section__heading,
+main .section__head .section__heading,
+main h2.inline-richtext,
+.shopify-section h2.section__heading {
+  font-size: var(--vr-h2);
+  line-height: 1.15;
+  padding-block: 0;
+}
+
+/* Eyebrow / subheading above headings */
+.section__head .text--label,
+.section__head-title .text--label,
+.section-page-banner__content .text--label,
+.hero__subheading {
+  display: block;
+  font-size: var(--vr-eyebrow) !important;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-block-end: 12px;
+}
+
+/* --- Buttons ------------------------------------------------------------- */
+.button:not(.button--text):not(.button--icon):not(.breadcrumbs__link):not(.product-card__add-to-cart--button):not(.text-truncator__button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 32px;
+  font-size: 12.5px;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+}
+
+@media screen and (min-width: 1024px) {
+  .button:not(.button--text):not(.button--icon):not(.breadcrumbs__link):not(.product-card__add-to-cart--button):not(.text-truncator__button) {
+    font-size: 13px;
+  }
+}
+
+/* Text-style buttons (e.g. "Explore the Edit") — readable, not tiny */
+.button.button--text:not(.breadcrumbs__link):not(.text-truncator__button) {
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+}
+
+/* --- Header navigation --------------------------------------------------- */
+/* !important needed: the header's own Custom CSS field (ID-scoped) sets the size */
+.header__nav-link,
+.header__nav-link.text--link {
+  font-size: 12.5px !important;
+  letter-spacing: 0.1em !important;
+}
+
+/* the header's Custom CSS sets a 5rem gap, which wraps the bigger links to 2 rows */
+.header__nav-items {
+  column-gap: clamp(20px, 2vw, 36px) !important;
+}
+
+/* small laptops: keep the menu on one row next to the centred logo */
+@media screen and (max-width: 1279px) {
+  .header__nav-items {
+    column-gap: 16px !important;
+    flex-wrap: nowrap !important;
+  }
+  .header__nav-link,
+  .header__nav-link.text--link {
+    letter-spacing: 0.06em !important;
+    white-space: nowrap;
+  }
+}
+
+/* Hero slides: big, but not so big that a long sentence breaks into 3 lines */
+.hero-banner h2,
+.hero-banner .hero__heading,
+.section-full-width-banner h2 {
+  font-size: clamp(32px, 3.4vw, 52px);
+  line-height: 1.1;
+}
+
+.hero-banner .hero__heading {
+  max-width: 24ch;
+  margin-inline: auto;
+}
+
+.hero-banner .hero__content.text-start .hero__heading {
+  margin-inline: 0;
+}
+
+/* --- Long text blocks ---------------------------------------------------- */
+.section-page-banner__text,
+.section-multitile__text,
+.seo-content .rte,
+.product__description .rte {
+  max-width: 62ch;
+}
+
+.seo-content .rte {
+  margin-inline: auto;
+}
+
+.seo-content .rte,
+.seo-content .rte p {
+  font-size: var(--vr-body-size);
+  line-height: var(--vr-body-lh);
+}
+
+/* --- Tap targets (min 44px) --------------------------------------------- */
+.header__utils-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.button.button--text:not(.breadcrumbs__link):not(.text-truncator__button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+
+/* ==========================================================================
+   STEP 2 — SPACING SYSTEM
+   ========================================================================== */
+
+/* --- Page container: 1400px max, responsive gutters ---------------------- */
+:root {
+  --page-width: var(--vr-container);
+}
+
+.container:not(.max-w-full),
+.container.max-w-fluid {
+  max-width: calc(var(--vr-container) + 2 * var(--vr-gutter));
+  padding-inline: var(--vr-gutter);
+}
+
+/* --- Section vertical rhythm --------------------------------------------- */
+/* Sections print their own ID-scoped padding (unit x setting), so !important
+   is required to make it consistent. Full-bleed image/hero sections keep 0. */
+main > .shopify-section:not(.section-hero-banner):not(.section-full-width-banner):not([id$="__main"]):not([id*="__multitile"]):not(:has(> div > .section-page-banner__group)) > div:first-of-type,
+.shopify-section-group-footer-group.section-trust-indicators > div:first-of-type {
+  padding-block: var(--vr-section-y) !important;
+}
+
+/* Sections with an inner .section wrapper — avoid double padding */
+main .shopify-section .section.layout-1,
+main .shopify-section .section.layout-2 {
+  padding-block: 0;
+}
+
+/* Collection: banner then toolbar/grid flow as one block */
+main > .shopify-section:has(> .collection) > .collection {
+  padding-block: 0 var(--vr-section-y) !important;
+}
+
+/* --- Heading -> content gap ---------------------------------------------- */
+main .section__head {
+  margin-block-end: 0;
+  padding-block-end: var(--vr-head-gap);
+}
+
+/* --- Trust bar above footer: no big empty coloured blocks ---------------- */
+.shopify-section.shopify-section-group-footer-group.section-trust-indicators > div:first-of-type {
+  padding-block: 48px !important;
+}
+
+/* When the last page section has the same colour scheme as the trust bar,
+   don't stack two paddings into one empty coloured band */
+body:has(main > .shopify-section:last-child > .color-scheme-2) .shopify-section.shopify-section-group-footer-group.section-trust-indicators > .color-scheme-2 {
+  padding-block-start: 0 !important;
+}
+
+/* Remove the empty coloured band above the footer */
+.shopify-section-group-footer-group .section-trust-indicators__swiper {
+  margin-block: 0;
+}
+
+
+/* ==========================================================================
+   STEP 3 — HOME PAGE
+   ========================================================================== */
+
+/* --- "The Fall Edit" collection tiles ------------------------------------ */
+.section__featured-collections .container.max-w-full {
+  max-width: calc(var(--vr-container) + 2 * var(--vr-gutter));
+  padding-inline: var(--vr-gutter);
+  margin-inline: auto;
+}
+
+.section__featured-collections .section__head {
+  text-align: center;
+}
+
+@media screen and (min-width: 750px) {
+  /* Turn the slider into a real grid on tablet/desktop */
+  .section__featured-collections .card-slider__wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    transform: none !important;
+  }
+
+  .section__featured-collections .card-slider__slide {
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .section__featured-collections .swiper-button,
+  .section__featured-collections .swiper-pagination {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .section__featured-collections .card-slider__wrapper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.section__featured-collections .card-collection {
+  position: relative;
+  aspect-ratio: 4 / 5 !important;
+  height: auto;
+}
+
+.section__featured-collections .card-collection__content-wrapper {
+  position: relative;
+  height: 100%;
+}
+
+.section__featured-collections .card-collection__media {
+  aspect-ratio: auto;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.section__featured-collections .card-collection__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms ease;
+}
+
+/* Soft dark gradient under the title for readability */
+.section__featured-collections .card-collection__media::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.55) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.section__featured-collections .card-collection__content {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 2;
+  padding: 24px;
+  pointer-events: none;
+}
+
+.section__featured-collections .card-collection__heading,
+.section__featured-collections .card-collection__heading span {
+  font-size: clamp(22px, 1.8vw, 26px);
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #fff; /* white on the dark gradient (same as before) */
+}
+
+@media (hover: hover) {
+  .section__featured-collections .card-collection:hover .card-collection__media img {
+    transform: scale(1.03);
+  }
+}
+
+/* --- Full-width banner text --------------------------------------------- */
+.section-full-width-banner .rte p,
+.section-full-width-banner .content p {
+  font-size: var(--vr-body-size);
+  line-height: var(--vr-body-lh);
+}
+
+/* --- Multitile ----------------------------------------------------------- */
+/* full-bleed image tiles: no coloured gap above/below */
+main > .shopify-section[id*="__multitile"] > div:first-of-type {
+  padding-block: 0 !important;
+}
+
+.section-multitile__media,
+.section-multitile__block {
+  max-height: min(85vh, 780px);
+}
+
+.section-multitile__media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-multitile__content > div {
+  max-width: 480px;
+}
+
+.section-multitile__content h2,
+.section-multitile__content .inline-richtext {
+  font-size: var(--vr-h2) !important;
+  line-height: 1.15;
+  margin-block-end: 16px;
+}
+
+.section-multitile__text,
+.section-multitile__text p {
+  font-size: var(--vr-body-size);
+  line-height: var(--vr-body-lh);
+}
+
+.section-multitile__content .button {
+  margin-block-start: 24px;
+}
+
+/* --- Highlighted product ------------------------------------------------- */
+.highlighted-product__heading {
+  font-size: var(--vr-eyebrow) !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-block-end: var(--vr-head-gap);
+}
+
+/* --- Social / Instagram block -------------------------------------------- */
+.social-media-highlights__content-card {
+  padding: 32px !important;
+}
+
+.social-media-highlights__content-card h2,
+.section--social-media-highlights .section__heading {
+  font-size: 20px !important;
+  line-height: 1.3;
+}
+
+.social-media-highlights__content-card p,
+.social-media-highlights__subheading {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* --- Trust bar ----------------------------------------------------------- */
+.section-trust-indicators__tile {
+  padding: 32px 24px;
+}
+
+.section-trust-indicators__title {
+  font-size: 19px !important;
+  line-height: 1.3;
+}
+
+.section-trust-indicators__subheading {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.section-trust-indicators__icon {
+  font-size: 28px;
+  width: auto;
+  height: auto;
+  margin-inline: auto;
+  margin-block-end: 16px;
+}
+
+.section-trust-indicators__icon svg {
+  width: 28px !important;
+  min-width: 28px;
+  height: 28px !important;
+  flex: 0 0 28px;
+}
+
+/* --- Footer -------------------------------------------------------------- */
+/* Main footer: classic columns breathing room */
+.shopify-section.shopify-section-group-footer-group:has(.footer__brand) > .footer {
+  padding-block-start: 64px !important;
+  padding-block-end: 48px !important;
+}
+
+/* Copyright meta strip: compact, not a second full footer */
+.shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) > .footer {
+  padding-block-start: 18px !important;
+  padding-block-end: 18px !important;
+}
+
+.shopify-section-group-footer-group .section-footer {
+  padding-block-start: 0;
+}
+
+.footer .footer__block-heading {
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-block-end: 14px;
+  padding-block: 0;
+  color: rgba(var(--color-foreground), 0.72);
+}
+
+.footer a,
+.footer .rte,
+.footer .rte p,
+.footer li {
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+/* Brand column */
+.footer .footer__brand-logo {
+  margin-inline: 0 !important;
+  min-width: 0;
+}
+
+.footer .footer__brand .rte {
+  max-width: 26rem;
+}
+
+.footer .footer__brand .rte p + p {
+  margin-block-start: 0.35em;
+}
+
+/*
+  Force classic vertical menus even if a block is still set to horizontal
+  in the theme editor (matches the broken screenshot layout).
+*/
+.shopify-section.shopify-section-group-footer-group:has(.footer__brand) .footer__nav-desktop {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+}
+
+.shopify-section.shopify-section-group-footer-group:has(.footer__brand) .footer__links {
+  display: flex !important;
+  flex-direction: column !important;
+  row-gap: 0 !important;
+  flex-wrap: nowrap !important;
+}
+
+.shopify-section.shopify-section-group-footer-group:has(.footer__brand) .footer__links a {
+  padding-block: 0;
+}
+
+/* menu links: comfortable tap height without looking spaced out */
+.footer li > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+}
+
+.footer .footer__newsletter {
+  max-width: 34rem;
+  width: 100%;
+  margin-inline-start: auto;
+}
+
+.footer .footer__newsletter-text {
+  margin-block-start: 8px;
+  margin-block-end: 4px;
+  opacity: 0.85;
+}
+
+.newsletter__terms label,
+.hero__swiper-pagination .swiper-pagination-bullet span {
+  font-size: 12px;
+}
+
+/* Copyright bar: quieter type + refined divider */
+.shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .container {
+  border-block-start-color: rgba(var(--color-foreground), 0.14);
+  padding-block-start: 0 !important;
+}
+
+.footer .footer__richtext--copyright,
+.footer .footer__richtext--copyright p {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: rgba(var(--color-foreground), 0.72);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.footer .footer__payment .list-payment {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.footer .footer__payment .list-payment__item > svg {
+  width: 2.4rem;
+  height: auto;
+  display: block;
+}
+
+.footer .footer__follow-on-shop {
+  transform: none !important;
+  width: auto !important;
+  max-width: 100%;
+  margin-inline-start: auto;
+}
+
+@media screen and (min-width: 990px) {
+  /* Classic 4 columns: Brand | Quick Links | Policies | Newsletter */
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer .grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr) minmax(0, 1fr) minmax(0, 1.45fr) !important;
+    column-gap: 40px !important;
+    row-gap: 0 !important;
+    align-items: start;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer__block {
+    grid-column: auto / span 1 !important;
+    grid-row: auto !important;
+    width: 100%;
+    overflow: visible;
+  }
+
+  /* Keep classic order even if theme-editor block order is stale */
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer__block:has(.footer__brand) {
+    order: 1;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer__block:has(.footer__nav-desktop),
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer__block:has(.footer__accordion) {
+    order: 2;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) .section-footer__block:has(.footer__newsletter) {
+    order: 3;
+  }
+
+  /* Clean copyright row: copyright | payments | follow */
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer .grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr) !important;
+    column-gap: 24px !important;
+    row-gap: 0 !important;
+    align-items: center;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer__block {
+    grid-column: auto / span 1 !important;
+    grid-row: auto !important;
+    overflow: visible;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer__block:has(.footer__richtext--copyright) {
+    justify-content: flex-start;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer__block:has(.footer__payment) {
+    justify-content: center;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer__block:has(.footer__follow-on-shop) {
+    justify-content: flex-end;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .shopify-section.shopify-section-group-footer-group:has(.footer__brand) > .footer {
+    padding-block-start: 48px !important;
+    padding-block-end: 32px !important;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) > .footer {
+    padding-block-start: 16px !important;
+    padding-block-end: 24px !important;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer .grid {
+    row-gap: 14px;
+    justify-items: center;
+  }
+
+  .shopify-section.shopify-section-group-footer-group:has(.footer__richtext--copyright) .section-footer__block {
+    justify-content: center;
+  }
+
+  .footer .footer__richtext--copyright,
+  .footer .footer__richtext--copyright p {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .footer .footer__follow-on-shop {
+    margin-inline: auto;
+  }
+
+  .footer .footer__brand {
+    margin-block-end: 4px;
+  }
+
+  .footer .footer__newsletter {
+    max-width: none;
+    margin-inline-start: 0;
+  }
+}
+
+
+/* ==========================================================================
+   STEP 4 — PRODUCT CARD (collection, home, "You may also like")
+   ========================================================================== */
+
+/* One image ratio for every card: 4/5 portrait */
+.product-card .product-card__media {
+  --product-card-hover-transition: var(--vr-ease);
+  aspect-ratio: 4 / 5 !important;
+}
+
+.product-card .product-card__media img {
+  object-fit: cover !important;
+  transition: opacity var(--vr-ease), transform var(--vr-ease);
+}
+
+/* Hover (desktop only): 2nd image if there is one (theme handles that), otherwise zoom */
+@media (hover: hover) and (min-width: 1024px) {
+  .product-card:hover .product-card__media:not(.product-card__media--hoverable) img,
+  .product-card:hover .product-card__media.product-card__media--hoverable:not(:has(.hover-img)) img {
+    transform: scale(1.03);
+  }
+}
+
+@media (hover: none), (max-width: 1023px) {
+  .is--hovering .product-card__media.product-card__media--hoverable img:first-child {
+    opacity: 1 !important;
+    z-index: 1 !important;
+  }
+  .is--hovering .product-card__media.product-card__media--hoverable img.hover-img {
+    opacity: 0 !important;
+  }
+}
+
+product-card.product-card,
+.product-card {
+  gap: 0;
+}
+
+.product-card .product-card__content {
+  padding-block-start: 14px;
+  gap: 6px;
+}
+
+.product-card .product-card__info {
+  gap: 6px;
+}
+
+/* Title: !important beats the per-section Custom CSS (font-family is left as is) */
+.product-card .product-card__info .product-card__title,
+.product-card .product-card__title a {
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.product-card .product-card__title a,
+.product-card .product-card__title span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-card .product-card__info .product-card__price .price,
+.product-card .product-card__price .price {
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+}
+
+.product-card .price .price__sale s,
+.product-card .price s,
+.product-card .price del {
+  opacity: 0.55;
+  text-decoration: line-through;
+  font-weight: 400;
+}
+
+@media screen and (min-width: 750px) {
+  .product-card .product-card__info .product-card__title,
+  .product-card .product-card__title a {
+    font-size: 15px !important;
+  }
+}
+
+/* Variant info (only rendered for multi-variant products — see card-product.liquid) */
+.product-card .product-card__variants--info {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* Badges: over the image, top-left */
+.product-card {
+  position: relative;
+}
+
+.product-card .product-card__badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  margin: 0;
+}
+
+/* "Sold out" badge: white text (requested) on the existing dark badge */
+.product-card__badge.product-card__badge--sold-out {
+  color: #fff !important;
+}
+
+.product-card .product-card__badge {
+  font-size: 11px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 6px 10px;
+}
+
+/* --- Product grid -------------------------------------------------------- */
+.collection .collection-grid-container__products {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  row-gap: 32px !important;
+  column-gap: 12px !important;
+}
+
+@media screen and (min-width: 750px) {
+  .collection .collection-grid-container__products {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    row-gap: 48px !important;
+    column-gap: 24px !important;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .collection .collection-grid-container__products {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+
+/* ==========================================================================
+   STEP 5 — COLLECTION PAGE
+   ========================================================================== */
+
+/* outer wrapper: no extra section padding — the inner group carries 72/56 */
+main > .shopify-section:has(> div > .section-page-banner__group) > div:first-of-type {
+  padding-block: 0 !important;
+}
+
+.section-page-banner__group {
+  padding-block: 72px 56px !important;
+}
+
+.breadcrumbs,
+.breadcrumbs .breadcrumbs__link,
+.breadcrumbs li {
+  font-size: 12px !important;
+}
+
+/* Sort / filter option lists */
+.collection-facets li,
+.collection-facets label,
+.collection-facets .facets__label,
+.facets__drawer label {
+  font-size: 14px;
+}
+
+.section-page-banner__group .page-banner__title {
+  font-size: var(--vr-h1) !important;
+  line-height: 1.1;
+  padding-block: 0;
+}
+
+.section-page-banner__text,
+.section-page-banner__text p {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 680px;
+}
+
+/* Toolbar: Filters / count / Sort */
+.collection-facets__inner {
+  padding-block: 0 !important;
+  margin-block-end: 32px !important;
+  align-items: center;
+}
+
+.collection-facets,
+.collection-facets .facets__summary,
+.collection-facets button,
+.collection-facets__status,
+.collection-facets__status span,
+.collection-facets__product-count {
+  font-size: 14px;
+}
+
+.collection-facets .facets__summary,
+.collection-facets button:not(.button--icon),
+.collection-facets .facets__actions-item > * {
+  min-height: 44px;
+}
+
+main .collection > .collection-facets {
+  padding-block-start: 32px;
+}
+
+.collection-facets__status {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 4px;
+  align-items: baseline;
+}
+
+
+/* ==========================================================================
+   STEP 6 — PRODUCT PAGE
+   ========================================================================== */
+
+/* Less empty space above the breadcrumb (~90px -> ~32px) */
+main > .shopify-section.main-product:not(.section-highlighted-product) > div:first-of-type {
+  padding-block: 0 var(--vr-section-y) !important;
+}
+
+.main-product .product__topbar-nav {
+  padding-block: 32px 24px;
+}
+
+.main-product .product__breadcrumbs,
+.main-product .product__breadcrumbs .breadcrumbs__link,
+.main-product .product__breadcrumbs li {
+  font-size: 12px;
+}
+
+/* Title */
+.main-product h1.product__title {
+  font-size: clamp(26px, 2.4vw, 36px);
+  line-height: 1.2;
+  /* the scheme's main (dark) text colour — the grey 84,84,84 is the body copy colour */
+  color: rgb(var(--color-heading-text));
+  text-transform: none;
+}
+
+/* Price + tax note */
+.main-product .product__price .price,
+.main-product .product__price .price span {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.main-product .product__price {
+  flex-wrap: wrap;
+}
+
+/* The theme shows a truncated note + an "i" tooltip whose icon is absolutely
+   positioned at the top of the price row. With the note on its own full line
+   the tooltip is redundant and its icon sat on top of the price — hide it. */
+.main-product .product__price > .tooltip {
+  display: none !important;
+}
+
+.main-product .product__price--info {
+  display: block;
+  flex-basis: 100%;
+  width: 100% !important; /* theme JS sets an inline width to fit beside the price */
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  margin-block-start: 6px;
+  font-size: 13px;
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 0.7;
+}
+
+.main-product .product__price--info a {
+  font-size: 13px;
+}
+
+/* SKU: muted text, no box */
+.main-product .product__sku span {
+  font-size: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 0.65;
+  letter-spacing: 0.04em;
+}
+
+/* Description */
+.main-product .product__description,
+.main-product .product__description .rte,
+.main-product .product__description p,
+.main-product .product__description li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.main-product .product__description .rte {
+  max-width: 62ch;
+}
+
+.main-product .product__description p {
+  margin-block: 0 1em;
+}
+
+/* Bold lead-ins ("What makes it special:") get room above */
+.main-product .product__description p:has(> strong:first-child),
+.main-product .product__description p:has(> b:first-child) {
+  margin-block-start: 1.25em;
+}
+
+.main-product .product__description p:first-child {
+  margin-block-start: 0;
+}
+
+/* Buy buttons */
+.main-product .product-form__buttons {
+  gap: 12px;
+}
+
+.main-product .product-form__submit,
+.main-product .product-form__quantity,
+.main-product .shopify-payment-button__button {
+  min-height: 52px !important;
+}
+
+.main-product .product-form__submit {
+  font-size: 13px !important;
+}
+
+.main-product .shopify-payment-button {
+  margin-block-start: 0;
+  /* Shopify's own variable for the "Buy with Shop" / dynamic checkout button height */
+  --shopify-accelerated-checkout-button-block-size: 52px;
+}
+
+/* Shipping notes */
+.main-product .product__text--body,
+.main-product .product__text--content {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* "Fast shipping / Free returns" cards */
+.main-product .product__content-grid-item {
+  padding: 20px;
+}
+
+.main-product .product__content-grid-item span,
+.main-product .swiper__content-grid .swiper-slide span {
+  font-size: 13px;
+}
+
+.main-product .swiper__content-grid .swiper-slide {
+  padding: 20px;
+}
+
+.main-product .swiper__content-grid .swiper-slide svg {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+/* small helper links: keep them readable */
+.main-product .text-truncator__button,
+.main-product .text-truncator__button-text,
+.shopify-payment-button__more-options {
+  font-size: 12px !important;
+}
+
+.main-product .product__price--info,
+.main-product .product__price--info a {
+  font-size: 13px !important;
+}
+
+.main-product .product__content-grid-item svg {
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px;
+}
+
+/* Gallery: first image full width, the rest in a 2-column grid */
+@media screen and (min-width: 750px) {
+  .main-product .main-product__media--grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .main-product .main-product__media--grid > .main-product__media--grid-item {
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .main-product .main-product__media--grid > .main-product__media--grid-item:first-child {
+    grid-column: 1 / -1;
+  }
+
+  /* keep the info column sticky */
+  .main-product .product-grid__item--content-wrapper.product-grid__sticky {
+    position: sticky;
+    top: calc(var(--header-height, 0px) + 24px);
+  }
+}
+
+/* "Loved by others" — same heading style as the rest of the site */
+.section--product-recommendations .section__heading,
+.section--product-recommendations .section__heading strong {
+  font-size: var(--vr-h2) !important;
+  line-height: 1.15;
+  font-weight: inherit;
+  /* the heading text is typed in capitals ("LOVED BY OTHERS"); show it in sentence case */
+  text-transform: lowercase;
+}
+
+.section--product-recommendations .section__heading::first-letter {
+  text-transform: uppercase;
+}
+
+.section--product-recommendations .section__head {
+  text-align: center;
+}

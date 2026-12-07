@@ -1,5 +1,8 @@
 {%- assign product = section.settings.highlighted_product -%}
 
+{%- comment -%} VR: render nothing when no product is selected (placeholder only shows in the theme editor) {%- endcomment -%}
+{%- if product != blank or request.design_mode -%}
+
 {%- assign product_form_id = 'product-form-' | append: section.id -%}
 
 {%- assign arrow_type = settings.arrow_type -%}
@@ -667,6 +670,7 @@
     </div>
   </div>
 </div>
+{%- endif -%}{%- comment -%} VR: end blank-product guard {%- endcomment -%}
 
 {% schema %}
 {

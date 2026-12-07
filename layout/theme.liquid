@@ -142,5 +142,8 @@
     <country-drawer class="drawer">
       {%- render 'country-drawer', append_id: 'theme' -%}
     </country-drawer>
+
+    {%- comment -%} VR: design overrides — loaded last so it comes after base.css and every section stylesheet {%- endcomment -%}
+    {{ 'vr-design-overrides.css' | asset_url | stylesheet_tag }}
   </body>
 </html>

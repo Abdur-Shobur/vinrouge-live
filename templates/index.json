@@ -126,9 +126,7 @@
     },
     "seo_content_KbC4yK": {
       "type": "seo-content",
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "section_layout": "normal",
         "heading": "A Slower Season at Home",
@@ -384,9 +382,7 @@
         "collection_slide_Jk3aWw",
         "collection_slide_cxQ6TY"
       ],
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "layout": "layout-2",
         "heading": "The Fall Edit",
@@ -467,9 +463,7 @@
         "content_hjz7UM",
         "buttons_eBiR3e"
       ],
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "enable_transparent_header": true,
         "media_position": "background",
@@ -613,9 +607,7 @@
         "tile_dYjcUJ",
         "tile_J4jAMH"
       ],
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "block_order_mobile": false,
         "heading": "",
@@ -718,9 +710,7 @@
     },
     "seo_content_tAiwim": {
       "type": "seo-content",
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "section_layout": "boxed",
         "heading": "The Art of Gathering",
@@ -825,9 +815,7 @@
         "tile_afLCfp"
       ],
       "disabled": true,
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "block_order_mobile": true,
         "heading": "",
@@ -947,9 +935,7 @@
         "testimonial_xMPVKD"
       ],
       "disabled": true,
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "heading": "What Our Community Is Saying",
         "heading_size": "h3",
@@ -1018,9 +1004,7 @@
         "image_Lcx9JC",
         "image_WfqXni"
       ],
-      "custom_css": [
-        "h2 {font-size: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "layout": "default",
         "remove_desktop_spacing": false,

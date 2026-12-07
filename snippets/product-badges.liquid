@@ -83,6 +83,9 @@
         {% if badge != blank %}
           {% capture additional_badge_classes %}{% if badge contains discount_locale and discount_locale != blank %} product-card__badge--discount{% endif %}{% if badge contains discount_locale_ghost and discount_locale_ghost != blank %} product-card__badge--discount hidden{% endif %} {% if settings.button_border_radius == "0" %}product-card__badge--square{% else %}product-card__badge--rounded{% endif %}{% endcapture %}
           {%- assign badge_classes = 'product-card__badge' | append: additional_badge_classes | strip -%}
+          {%- comment -%} VR: mark the sold-out badge so it can be styled on its own {%- endcomment -%}
+          {%- assign vr_sold_out_label = 'product.sold_out' | t -%}
+          {%- if badge == vr_sold_out_label -%}{%- assign badge_classes = badge_classes | append: ' product-card__badge--sold-out' -%}{%- endif -%}
           <span class="{{ badge_classes }}">
             {%- if badge contains discount_locale or badge contains discount_locale_ghost -%}
               {{ badge }}

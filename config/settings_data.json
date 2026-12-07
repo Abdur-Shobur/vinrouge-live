@@ -12,7 +12,7 @@
     "type_heading_font": "serif",
     "heading_font_scale": 100,
     "heading_letter_spacing": "0",
-    "heading_text_transform": "capitalize",
+    "heading_text_transform": "none",
     "heading_word_break": "break-word",
     "type_body_font": "system_ui_n4",
     "body_font_scale": 99,
@@ -1274,8 +1274,6 @@
     }
   },
   "platform_customizations": {
-    "custom_css": [
-      "h2 {font-size: 15px;}"
-    ]
+    "custom_css": []
   }
 }
